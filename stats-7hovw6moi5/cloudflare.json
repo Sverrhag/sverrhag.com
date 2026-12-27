@@ -1,6 +1,6 @@
 {
   "source": "Cloudflare, read through the analytics API",
-  "snapshotAt": "2026-12-26T07:06:27Z",
+  "snapshotAt": "2026-12-27T07:01:24Z",
   "zones": [
     {
       "domain": "letteradventures.com",
@@ -9,19 +9,19 @@
       "metrics": [
         {
           "label": "Visits",
-          "value": "168"
+          "value": "135"
         },
         {
           "label": "Page views",
-          "value": "227"
+          "value": "184"
         },
         {
           "label": "Requests",
-          "value": "10,133"
+          "value": "5,840"
         },
         {
           "label": "Data transfer",
-          "value": "86.02 MB"
+          "value": "50.63 MB"
         },
         {
           "label": "Djuräventyret page views",
@@ -29,37 +29,37 @@
         },
         {
           "label": "Server errors (5xx)",
-          "value": "2 (0.02 %)"
+          "value": "0 (0.00 %)"
         }
       ],
       "tables": [
         {
           "title": "Play activity by language",
-          "note": "Requests for voice clips under /audio/<language>/. This is the best signal for which language is actually played, because switching language in the game does not load a new page. Clips are cached by the browser and are not fetched at all when the voice is off, so compare the proportions rather than the absolute numbers. Includes our own test runs. Name clips (82 requests across all languages in this period) are included and can land under a language other than the one played.",
+          "note": "Requests for voice clips under /audio/<language>/. This is the best signal for which language is actually played, because switching language in the game does not load a new page. Clips are cached by the browser and are not fetched at all when the voice is off, so compare the proportions rather than the absolute numbers. Includes our own test runs. Name clips (33 requests across all languages in this period) are included and can land under a language other than the one played.",
           "rows": [
             {
               "label": "German",
-              "value": "3,880"
+              "value": "1,647"
             },
             {
               "label": "French",
-              "value": "3,222"
+              "value": "1,623"
             },
             {
               "label": "Spanish",
-              "value": "1,812"
+              "value": "1,275"
             },
             {
               "label": "English",
-              "value": "11"
-            },
-            {
-              "label": "Portuguese",
-              "value": "11"
+              "value": "510"
             },
             {
               "label": "Swedish",
-              "value": "10"
+              "value": "7"
+            },
+            {
+              "label": "Portuguese",
+              "value": "4"
             }
           ]
         },
@@ -69,31 +69,31 @@
           "rows": [
             {
               "label": "/ (start page, all languages)",
-              "value": "70"
-            },
-            {
-              "label": "/en/… (game pages)",
-              "value": "48"
-            },
-            {
-              "label": "/fr/…",
-              "value": "30"
-            },
-            {
-              "label": "/de/…",
-              "value": "28"
+              "value": "52"
             },
             {
               "label": "/es/…",
-              "value": "22"
+              "value": "35"
             },
             {
               "label": "/sv/…",
-              "value": "14"
+              "value": "25"
+            },
+            {
+              "label": "/en/… (game pages)",
+              "value": "23"
+            },
+            {
+              "label": "/de/…",
+              "value": "19"
             },
             {
               "label": "/pt/…",
-              "value": "12"
+              "value": "15"
+            },
+            {
+              "label": "/fr/…",
+              "value": "13"
             },
             {
               "label": "Djuräventyret (private game, separate from Letter Adventures)",
@@ -101,7 +101,7 @@
             },
             {
               "label": "/privacy.html",
-              "value": "3"
+              "value": "2"
             }
           ]
         },
@@ -110,39 +110,39 @@
           "rows": [
             {
               "label": "United States",
-              "value": "60"
-            },
-            {
-              "label": "Germany",
-              "value": "36"
-            },
-            {
-              "label": "France",
-              "value": "27"
-            },
-            {
-              "label": "Taiwan",
-              "value": "25"
-            },
-            {
-              "label": "China",
-              "value": "21"
-            },
-            {
-              "label": "Tor",
-              "value": "10"
-            },
-            {
-              "label": "Brazil",
-              "value": "5"
+              "value": "74"
             },
             {
               "label": "Singapore",
+              "value": "24"
+            },
+            {
+              "label": "China",
+              "value": "22"
+            },
+            {
+              "label": "Austria",
+              "value": "10"
+            },
+            {
+              "label": "Germany",
+              "value": "8"
+            },
+            {
+              "label": "South Korea",
+              "value": "5"
+            },
+            {
+              "label": "Netherlands",
               "value": "4"
             },
             {
-              "label": "Ireland",
+              "label": "Brazil",
               "value": "4"
+            },
+            {
+              "label": "France",
+              "value": "3"
             }
           ]
         },
@@ -151,15 +151,11 @@
           "rows": [
             {
               "label": "Desktop",
-              "value": "175"
+              "value": "124"
             },
             {
               "label": "Mobile",
-              "value": "40"
-            },
-            {
-              "label": "Tablet",
-              "value": "12"
+              "value": "60"
             }
           ]
         },
@@ -168,40 +164,40 @@
           "note": "Unknown/Others, curl and anything named Bot are almost entirely crawlers, link previews and scripts, so a large share of the page views are not people.",
           "rows": [
             {
-              "label": "Chrome",
-              "value": "79"
+              "label": "Unknown/Others",
+              "value": "51"
             },
             {
-              "label": "Unknown/Others",
-              "value": "67"
+              "label": "Chrome",
+              "value": "47"
             },
             {
               "label": "Mobile Safari",
-              "value": "26"
+              "value": "45"
             },
             {
               "label": "BingBot",
-              "value": "21"
+              "value": "20"
             },
             {
-              "label": "Edge",
-              "value": "8"
-            },
-            {
-              "label": "Samsung Internet",
-              "value": "8"
+              "label": "Chrome Mobile",
+              "value": "6"
             },
             {
               "label": "GoogleBot",
               "value": "6"
             },
             {
-              "label": "Firefox",
-              "value": "5"
+              "label": "Safari",
+              "value": "4"
             },
             {
-              "label": "Chrome Mobile",
+              "label": "Edge",
               "value": "3"
+            },
+            {
+              "label": "Chrome derivative",
+              "value": "1"
             }
           ]
         }
@@ -821,6 +817,21 @@
             "fr": 3222
           },
           "zoo": 0
+        },
+        {
+          "date": "2026-12-27",
+          "visits": 135,
+          "pageviews": 184,
+          "requests": 5840,
+          "audio": {
+            "sv": 7,
+            "en": 510,
+            "es": 1275,
+            "de": 1647,
+            "pt": 4,
+            "fr": 1623
+          },
+          "zoo": 0
         }
       ]
     },
@@ -832,11 +843,11 @@
       "metrics": [
         {
           "label": "Visits",
-          "value": "3"
+          "value": "2"
         },
         {
           "label": "Page views",
-          "value": "3"
+          "value": "2"
         },
         {
           "label": "Best Move Chess page views",
@@ -850,7 +861,7 @@
           "rows": [
             {
               "label": "/ (start page)",
-              "value": "3"
+              "value": "2"
             },
             {
               "label": "/projects/chess/ (Best Move Chess)",
@@ -862,12 +873,8 @@
           "title": "Page views by country",
           "rows": [
             {
-              "label": "United States",
+              "label": "Sweden",
               "value": "2"
-            },
-            {
-              "label": "Belgium",
-              "value": "1"
             }
           ]
         },
@@ -876,7 +883,7 @@
           "rows": [
             {
               "label": "None (direct)",
-              "value": "3"
+              "value": "2"
             }
           ]
         },
@@ -885,7 +892,7 @@
           "rows": [
             {
               "label": "Desktop",
-              "value": "3"
+              "value": "2"
             }
           ]
         },
@@ -894,10 +901,6 @@
           "rows": [
             {
               "label": "Chrome",
-              "value": "1"
-            },
-            {
-              "label": "Chrome derivative",
               "value": "1"
             },
             {
@@ -1272,6 +1275,15 @@
           "pages": {
             "chess": 0,
             "home": 3
+          }
+        },
+        {
+          "date": "2026-12-27",
+          "visits": 2,
+          "pageviews": 2,
+          "pages": {
+            "chess": 0,
+            "home": 2
           }
         }
       ]
