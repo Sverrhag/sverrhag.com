@@ -1,6 +1,6 @@
 {
   "source": "Cloudflare, read through the analytics API",
-  "snapshotAt": "2026-12-29T07:06:31Z",
+  "snapshotAt": "2026-12-30T07:06:38Z",
   "zones": [
     {
       "domain": "letteradventures.com",
@@ -9,57 +9,57 @@
       "metrics": [
         {
           "label": "Visits",
-          "value": "261"
+          "value": "292"
         },
         {
           "label": "Page views",
-          "value": "290"
+          "value": "453"
         },
         {
           "label": "Requests",
-          "value": "12,432"
+          "value": "13,574"
         },
         {
           "label": "Data transfer",
-          "value": "124.48 MB"
+          "value": "137.82 MB"
         },
         {
           "label": "Djuräventyret page views",
-          "value": "2"
+          "value": "5"
         },
         {
           "label": "Server errors (5xx)",
-          "value": "1 (0.01 %)"
+          "value": "3 (0.02 %)"
         }
       ],
       "tables": [
         {
           "title": "Play activity by language",
-          "note": "Requests for voice clips under /audio/<language>/. This is the best signal for which language is actually played, because switching language in the game does not load a new page. Clips are cached by the browser and are not fetched at all when the voice is off, so compare the proportions rather than the absolute numbers. Includes our own test runs. Name clips (84 requests across all languages in this period) are included and can land under a language other than the one played.",
+          "note": "Requests for voice clips under /audio/<language>/. This is the best signal for which language is actually played, because switching language in the game does not load a new page. Clips are cached by the browser and are not fetched at all when the voice is off, so compare the proportions rather than the absolute numbers. Includes our own test runs. Name clips (103 requests across all languages in this period) are included and can land under a language other than the one played.",
           "rows": [
             {
               "label": "French",
-              "value": "3,597"
-            },
-            {
-              "label": "German",
-              "value": "2,450"
+              "value": "3,838"
             },
             {
               "label": "Swedish",
-              "value": "2,195"
-            },
-            {
-              "label": "Spanish",
-              "value": "1,420"
-            },
-            {
-              "label": "English",
-              "value": "997"
+              "value": "2,441"
             },
             {
               "label": "Portuguese",
-              "value": "599"
+              "value": "1,970"
+            },
+            {
+              "label": "Spanish",
+              "value": "1,776"
+            },
+            {
+              "label": "English",
+              "value": "695"
+            },
+            {
+              "label": "German",
+              "value": "614"
             }
           ]
         },
@@ -69,39 +69,39 @@
           "rows": [
             {
               "label": "/ (start page, all languages)",
+              "value": "59"
+            },
+            {
+              "label": "/en/… (game pages)",
+              "value": "97"
+            },
+            {
+              "label": "/es/…",
+              "value": "68"
+            },
+            {
+              "label": "/pt/…",
               "value": "68"
             },
             {
               "label": "/fr/…",
-              "value": "47"
-            },
-            {
-              "label": "/pt/…",
-              "value": "39"
+              "value": "58"
             },
             {
               "label": "/de/…",
-              "value": "35"
-            },
-            {
-              "label": "/es/…",
-              "value": "33"
-            },
-            {
-              "label": "/en/… (game pages)",
-              "value": "31"
+              "value": "53"
             },
             {
               "label": "/sv/…",
-              "value": "26"
+              "value": "35"
             },
             {
               "label": "Djuräventyret (private game, separate from Letter Adventures)",
-              "value": "2"
+              "value": "5"
             },
             {
               "label": "/privacy.html",
-              "value": "2"
+              "value": "7"
             }
           ]
         },
@@ -110,39 +110,39 @@
           "rows": [
             {
               "label": "United States",
-              "value": "106"
+              "value": "188"
             },
             {
-              "label": "Singapore",
-              "value": "27"
-            },
-            {
-              "label": "Germany",
-              "value": "25"
+              "label": "Austria",
+              "value": "61"
             },
             {
               "label": "Russian Federation",
-              "value": "24"
+              "value": "41"
             },
             {
-              "label": "Sweden",
-              "value": "15"
-            },
-            {
-              "label": "SN",
-              "value": "12"
+              "label": "United Kingdom",
+              "value": "39"
             },
             {
               "label": "Brazil",
+              "value": "16"
+            },
+            {
+              "label": "Sweden",
+              "value": "13"
+            },
+            {
+              "label": "Japan",
+              "value": "13"
+            },
+            {
+              "label": "Singapore",
               "value": "12"
             },
             {
               "label": "France",
-              "value": "11"
-            },
-            {
-              "label": "Malaysia",
-              "value": "11"
+              "value": "12"
             }
           ]
         },
@@ -151,15 +151,15 @@
           "rows": [
             {
               "label": "Desktop",
-              "value": "164"
+              "value": "399"
             },
             {
               "label": "Mobile",
-              "value": "122"
+              "value": "52"
             },
             {
               "label": "Tablet",
-              "value": "4"
+              "value": "2"
             }
           ]
         },
@@ -168,40 +168,40 @@
           "note": "Unknown/Others, curl and anything named Bot are almost entirely crawlers, link previews and scripts, so a large share of the page views are not people.",
           "rows": [
             {
-              "label": "Mobile Safari",
-              "value": "104"
-            },
-            {
               "label": "Chrome",
-              "value": "47"
+              "value": "185"
             },
             {
               "label": "Unknown/Others",
-              "value": "41"
+              "value": "81"
             },
             {
               "label": "BingBot",
-              "value": "32"
+              "value": "59"
             },
             {
               "label": "YandexBot",
-              "value": "23"
+              "value": "41"
+            },
+            {
+              "label": "Mobile Safari",
+              "value": "34"
             },
             {
               "label": "Edge",
-              "value": "10"
-            },
-            {
-              "label": "Firefox",
-              "value": "8"
-            },
-            {
-              "label": "Safari",
-              "value": "8"
+              "value": "14"
             },
             {
               "label": "GoogleBot",
-              "value": "7"
+              "value": "14"
+            },
+            {
+              "label": "Safari",
+              "value": "13"
+            },
+            {
+              "label": "curl",
+              "value": "4"
             }
           ]
         }
@@ -866,6 +866,21 @@
             "fr": 3597
           },
           "zoo": 2
+        },
+        {
+          "date": "2026-12-30",
+          "visits": 292,
+          "pageviews": 453,
+          "requests": 13574,
+          "audio": {
+            "sv": 2441,
+            "en": 695,
+            "es": 1776,
+            "de": 614,
+            "pt": 1970,
+            "fr": 3838
+          },
+          "zoo": 5
         }
       ]
     },
@@ -877,11 +892,11 @@
       "metrics": [
         {
           "label": "Visits",
-          "value": "5"
+          "value": "0"
         },
         {
           "label": "Page views",
-          "value": "5"
+          "value": "0"
         },
         {
           "label": "Best Move Chess page views",
@@ -895,7 +910,7 @@
           "rows": [
             {
               "label": "/ (start page)",
-              "value": "5"
+              "value": "0"
             },
             {
               "label": "/projects/chess/ (Best Move Chess)",
@@ -905,59 +920,19 @@
         },
         {
           "title": "Page views by country",
-          "rows": [
-            {
-              "label": "France",
-              "value": "3"
-            },
-            {
-              "label": "China",
-              "value": "1"
-            },
-            {
-              "label": "SN",
-              "value": "1"
-            }
-          ]
+          "rows": []
         },
         {
           "title": "Referrers",
-          "rows": [
-            {
-              "label": "None (direct)",
-              "value": "5"
-            }
-          ]
+          "rows": []
         },
         {
           "title": "Devices",
-          "rows": [
-            {
-              "label": "Desktop",
-              "value": "4"
-            },
-            {
-              "label": "Mobile",
-              "value": "1"
-            }
-          ]
+          "rows": []
         },
         {
           "title": "Browsers",
-          "rows": [
-            {
-              "label": "Chrome",
-              "value": "3"
-            },
-            {
-              "label": "Chrome Mobile",
-              "value": "1"
-            },
-            {
-              "label": "Unknown/Others",
-              "value": "1"
-            }
-          ]
+          "rows": []
         }
       ],
       "note": "Counts the start page and the chess project under /projects/chess/. Visitors with ad blockers are not counted; the chess project also honours Do Not Track and Global Privacy Control.",
@@ -1352,6 +1327,15 @@
           "pages": {
             "chess": 0,
             "home": 5
+          }
+        },
+        {
+          "date": "2026-12-30",
+          "visits": 0,
+          "pageviews": 0,
+          "pages": {
+            "chess": 0,
+            "home": 0
           }
         }
       ]
